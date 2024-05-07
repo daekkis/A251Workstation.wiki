@@ -8,9 +8,9 @@ I-asema on verkkojako `//10.66.0.162/image`
 
 Käyttöjärjestelmä asennetaan USB-laitteelta ja se saadaan käynnistäväksi laitteeksi erillisellä ohjelmalla. Vaihtoehtoina ovat esimerkiksi:
 
-* Rufus, https://rufus.ie/en/
 * Windows Media Creation tool, https://www.microsoft.com/fi-fi/software-download/windows10
 * Balena Etcher, https://etcher.balena.io/
+* Rufus, https://rufus.ie/en/
 
 Oppilaitoksen koneissa käynnistäminen USB-laitteelta on estetty BIOS-asetuksissa. Asennuksen mahdollistamiseksi on muutettava käynnistysasetuksia. 
 
