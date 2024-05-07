@@ -11,3 +11,5 @@ Käyttöjärjestelmä asennetaan USB-laitteelta ja se saadaan käynnistäväksi 
 * Rufus, https://rufus.ie/en/
 * Windows Media Creation tool, https://www.microsoft.com/fi-fi/software-download/windows10
 * Balena Etcher, https://etcher.balena.io/
+
+Oppilaitoksen koneissa käynnistäminen USB-laitteelta on estetty BIOS-asetuksissa. Asennuksen mahdollistamiseksi on muutettava käynnistysasetuksia. Lenovo ThinkCentre M270 -koneessa
