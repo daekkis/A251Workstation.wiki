@@ -16,4 +16,4 @@ Oppilaitoksen koneissa käynnistäminen USB-laitteelta on estetty BIOS-asetuksis
 
 Lenovo ThinkCentre M270 -koneessa BIOS-asetuksiin päästään seuraavasti: 
 
-
+HP Elite Desk 800 G4 TWR -koneessa BIOS-asetuksia voidaan muuttaa seuraavalla tavalla:
