@@ -31,6 +31,7 @@
 * Davinci Resolve 18
 * OBS Studio
 * ATEM Software Control
+* Storyboarder
 
 # Apuohjelmat
 
